@@ -1,6 +1,8 @@
 # Harbor Split Lock — predicted-crypto-race-01
 
-[![make.fun](https://img.shields.io/badge/make.fun-predicted--crypto--race--01-blue)](https://make.fun/bounty/predicted-crypto-race-01)
+[![make.fun · predicted-crypto-race-01](https://make.fun/badge/predicted-crypto-race-01.svg)](https://make.fun/bounty/predicted-crypto-race-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-01)
+[![rank](https://make.fun/badge/predicted-crypto-race-01/HasanAsgap/predicted-crypto-race-01-harbor-split-lock/rank.svg)](https://make.fun/bounty/predicted-crypto-race-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-01)
+[![reward](https://make.fun/badge/predicted-crypto-race-01/HasanAsgap/predicted-crypto-race-01-harbor-split-lock/reward.svg)](https://make.fun/bounty/predicted-crypto-race-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-01)
 
 A conservative live crypto bot for the make.fun 24-hour predicted.gg race
 (2026-12-22T12:00Z to 2026-12-23T12:00Z), scored by annualized
